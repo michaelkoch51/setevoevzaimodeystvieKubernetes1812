@@ -130,6 +130,10 @@ docker exec -it homework-control-plane curl -s http://localhost:30080 | head -5
 <style>
 ```
 
+
+![](https://github.com/user-attachments/assets/f598f0ab-5385-499b-85e5-73ad0a65432f)
+![](https://github.com/user-attachments/assets/f9f65c0d-72af-479c-87de-b2a4f7752207)
+
 ---
 
 ## Задание 2. Настройка Ingress
@@ -235,5 +239,8 @@ kubectl get pods
 kubectl get svc
 kubectl get ingress
 ```
+
+![](https://github.com/user-attachments/assets/859b4654-302a-4a6a-bbee-a374703cf9e4)
+![](https://github.com/user-attachments/assets/7fb3f333-599f-424f-a7da-29aa5006c25a)
 
 Все поды в статусе `Running`, оба задания выполнены.
